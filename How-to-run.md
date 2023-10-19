@@ -9,8 +9,8 @@ Example: `FIRST_TOKEN_WEIGHT_LOCATION=0 NEXT_TOKEN_WEIGHT_LOCATION=1 SINGLE_INST
 Performance on Intel (R) Xeon (R) CPU Max 9468 with command
 `FIRST_TOKEN_WEIGHT_LOCATION=0 NEXT_TOKEN_WEIGHT_LOCATION=8 OMP_NUM_THREADS=8 numactl -C 0-7 -m 8 ./example /data/chatglm2-6b-cpu 3 1024`
 
-First token latency: ~3200 ms  
-Next token latency: 97.5 ms  
+First token latency:
+Next token latency:
 
 对于混合精度的分布式性能测试：
 ```shell

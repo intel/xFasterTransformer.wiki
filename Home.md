@@ -1,7 +1,7 @@
 Welcome to the xFasterTransformer wiki!
 
 [Code Contribution](https://github.com/intel/xFasterTransformer/wiki/Code-Contribution)  
-[How to build](https://github.com/intel/xFasterTransformer/wiki/Code-Contribution)  
+[How to build](https://github.com/intel/xFasterTransformer/wiki/How-to-build)  
 [How to debug](https://github.com/intel/xFasterTransformer/wiki/Code-Contribution)  
 [How to run](https://github.com/intel/xFasterTransformer/wiki/Code-Contribution)  
 

@@ -1,6 +1,6 @@
 ## Code Format
 
-repo中我提交的[.clang-format](https://github.com/intel-sandbox/ai.llm.llm-opt/blob/main/.clang-format)文件来配置C++格式化，[pyproject.toml](https://github.com/intel-sandbox/ai.llm.llm-opt/blob/main/pyproject.toml)来配置Python格式化。C++ Vscode默认的格式化就支持。  
+使用.clang-format文件来配置C++格式化，pyproject.toml来配置Python格式化。C++ Vscode默认的格式化就支持。  
 Python需要安装插件[Black Formatter - Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=ms-python.black-formatter)或者手动指定format工具为black  
 CmakeLists.txt使用cmake-format，Vscode安装插件[cmake-format](https://marketplace.visualstudio.com/items?itemName=cheshirekow.cmake-format)
 

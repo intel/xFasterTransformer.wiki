@@ -1,3 +1,5 @@
+## Hybrid data type with custom weight location
+
 How to use hybrid data type with custom weight location:
 * Change the data type to "bf16_fp16" in demo.py, which means to use BF16 weights for first token，FP16 weights for next tokens.
 * Set the environment variable: "FIRST_TOKEN_WEIGHT_LOCATION" and "NEXT_TOKEN_WEIGHT_LOCATION". Use the NUMA node ID as the value.

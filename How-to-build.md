@@ -26,3 +26,24 @@ $ make -j
 
 (1) Build UT with option -DXFT_BUILD_TESTS=ON, like cmake .. -DXFT_BUILD_TESTS=ON.  
 (2) Build with Debug option -DCMAKE_BUILD_TYPE=Debug, like cmake .. -DCMAKE_BUILD_TYPE=Debug. This will use -O0 instead of -O2 and open -g.
+
+## Create python whl package
+
+1. Prepare env
+- torch
+- python
+
+2. Build xfastertransformer.so
+```
+# cd <root_directory>
+mkdir build && cd build
+cmake ..
+```
+3. Create whl package
+```
+# cd <root_directory>
+python3 setup.py bdist_wheel --verbose 
+
+# add tag
+python setup.py egg_info --tag-build="avx512+fp32" bdist_wheel --verbose
+```

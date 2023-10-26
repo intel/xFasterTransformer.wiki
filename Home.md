@@ -5,4 +5,4 @@ Welcome to the xFasterTransformer wiki!
 [How to debug](https://github.com/intel/xFasterTransformer/wiki/how-to-debug)  
 [How to run](https://github.com/intel/xFasterTransformer/wiki/How-to-run)  
 
-![wechat](https://github.com/intel/xFasterTransformer/assets/33472713/77aba7c1-496c-43f2-8109-78117f2185dc)
+![image](https://github.com/intel/xFasterTransformer/assets/33472713/9b772352-3475-4dc4-a498-a43ed44c2364)

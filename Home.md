@@ -1,6 +1,6 @@
 Welcome to the xFasterTransformer wiki!
 
-[User Guide](https://github.com/intel/xFasterTransformer/wiki/User-Guide)  
+[User Guide](https://github.com/intel/xFasterTransformer/wiki/Guide-for-User)  
 [Developer Guide](https://github.com/intel/xFasterTransformer/wiki/Developer-Guide)
 
 [How to build](https://github.com/intel/xFasterTransformer/wiki/How-to-build)  

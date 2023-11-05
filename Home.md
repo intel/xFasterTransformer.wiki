@@ -9,4 +9,6 @@ Welcome to the xFasterTransformer wiki!
 
 [Code Contribution](https://github.com/intel/xFasterTransformer/wiki/Code-Contribution)  
 
+[Q&A](https://github.com/intel/xFasterTransformer/wiki/Q&A)
+
 ![image](https://github.com/intel/xFasterTransformer/assets/33472713/a5650c8d-8e31-421f-92c1-41a401ebf100)

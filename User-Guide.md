@@ -1,3 +1,7 @@
+# User Guide
+
+## Data Type Support Platform
+
 | DataType |     Platform     |                           |           Compile option            |
 | :------: | :--------------: | :-----------------------: | :---------------------------------: |
 |   FP16   |    Sky Lake+     |     Need to recompile     | -DAVX512_FP32_WEIGHT_ONLY_FP16=true |

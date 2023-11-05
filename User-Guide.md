@@ -1,5 +1,3 @@
-# User Guide
-
 ## Data Type Support Platform
 
 | DataType |     Platform     |                           |           Compile option            |

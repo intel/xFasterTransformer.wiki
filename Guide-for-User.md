@@ -68,7 +68,14 @@ $ python ./tools/opt_convert.py -i ./data/opt-1.3b-hf -o ./data/opt-1.3b-cpu
 $ mkdir build && cd build
 $ cmake ..
 $ make -j
-$ OMP_NUM_THREADS=24 mpirun -n 1 numactl -N 0 -m 0 ./example --model ../data/opt-1.3b-cpu/ --token ../data/opt-1.3b-hf/tokenizer_config.json --dtype fp16 --loop 3
+$ OMP_NUM_THREADS=24 mpirun -n 1 numactl -N 0 -m 0 ./example --model ../data/opt-1.3b-cpu/ --token ../data/opt-1.3b-hf/tokenizer_config.json --dtype fp16 --loop 3 --output_len 12
+
+[INFO] First token time: 27.455 ms
+[INFO] Second token time: 14.798 ms
+[INFO] Finalzie output is:
+==============================================
+</s> Once upon a time , there existed a little girl who liked to have adventures . Ċ She was a little girl who liked to have adventures .
+
 ```
 
 `patch-gitee.diff`

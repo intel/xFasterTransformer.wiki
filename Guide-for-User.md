@@ -15,6 +15,7 @@ The compile option for the same data type is conflict.
 # Step by Step Tutorial
 
 1) Need to buy an aliyun c8i instances, like:
+
 ```
 付费类型: 按量付费  
 地域: 华北2(北京)
@@ -29,6 +30,8 @@ The compile option for the same data type is conflict.
 安全组: sg-2zeh6hcxz3fdh52h93ww  
 弹性网卡:eth0/[默认]vsw-2zehknv6936um0619a8e4
 ```
+
+2) Download and convert LLM model, Run LLM in xFT
 
 ```bash
 # Pull xFT docker image

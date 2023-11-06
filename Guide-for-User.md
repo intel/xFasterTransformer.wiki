@@ -32,6 +32,7 @@ $ git lfs install
 # Download xFT
 $ git clone https://github.com/intel/xFasterTransformer.git
 $ cd xFasterTransformer/
+$ git apply ./patch-gitee.diff
 $ mv /data ./data
 
 # Run model
@@ -52,4 +53,89 @@ $ mkdir build && cd build
 $ cmake ..
 $ make -j
 $ OMP_NUM_THREADS=24 mpirun -n 1 numactl -N 0 -m 0 ./example --model ../data/opt-1.3b-cpu/ --token ../data/opt-1.3b-hf/tokenizer_config.json --dtype fp16 --loop 3
+```
+
+`patch-gitee.diff`
+```cmake
+diff --git a/cmake/cmdline.cmake b/cmake/cmdline.cmake
+index e96d77e..35addf1 100644
+--- a/cmake/cmdline.cmake
++++ b/cmake/cmdline.cmake
+@@ -26,7 +26,7 @@ include(ExternalProject)
+
+ # cmake-format: off
+ ExternalProject_Add(cmdline
+-  URL               https://github.com/tanakh/cmdline/archive/refs/heads/master.zip
++  URL               https://gitee.com/qccz123456/cmdline/releases/download/master/master.zip
+   URL_HASH          MD5=69f98dc95edcae8c423a62ceccf81644
+   TIMEOUT           60
+   SOURCE_DIR        ${CMAKE_SOURCE_DIR}/3rdparty/cmdline
+diff --git a/cmake/ig.cmake b/cmake/ig.cmake
+index 2f88bd4..10e082e 100644
+--- a/cmake/ig.cmake
++++ b/cmake/ig.cmake
+@@ -26,7 +26,7 @@ include(ExternalProject)
+
+ # cmake-format: off
+ ExternalProject_Add(ig_lib
+-  URL               https://github.com/intel/xFasterTransformer/releases/download/IntrinsicGemm/ig_v1.1.tar.gz
++  URL               https://gitee.com/qccz123456/xFasterTransformer/releases/download/IntrinsicGemm/ig_v1.1.tar.gz
+   URL_HASH          MD5=47e5a2cd021caad2b1367c0b71dff2e7
+   TIMEOUT           60
+   SOURCE_DIR        ${CMAKE_SOURCE_DIR}/3rdparty/ig
+diff --git a/cmake/jsoncpp.cmake b/cmake/jsoncpp.cmake
+index 3334b4c..73b8283 100644
+--- a/cmake/jsoncpp.cmake
++++ b/cmake/jsoncpp.cmake
+@@ -26,7 +26,7 @@ include(ExternalProject)
+
+ # cmake-format: off
+ ExternalProject_Add(jsoncpp_lib
+-  URL               https://github.com/open-source-parsers/jsoncpp/archive/refs/tags/1.8.4.tar.gz
++  URL               https://gitee.com/qccz123456/jsoncpp/releases/download/v1.8.4/1.8.4.tar.gz
+   URL_HASH          MD5=fa47a3ab6b381869b6a5f20811198662
+   TIMEOUT           60
+   SOURCE_DIR        ./jsoncpp-prefix
+diff --git a/cmake/mklml.cmake b/cmake/mklml.cmake
+index 4baec46..de9e06c 100644
+--- a/cmake/mklml.cmake
++++ b/cmake/mklml.cmake
+@@ -26,9 +26,9 @@ include(ExternalProject)
+
+ # cmake-format: off
+ ExternalProject_Add(mklml
+-  URL               https://github.com/oneapi-src/oneDNN/releases/download/v0.21/mklml_lnx_2019.0.5.20190502.tgz
++  URL               https://gitee.com/qccz123456/oneDNN/releases/download/v0.21/mklml_lnx_2019.0.5.20190502.tgz
+   URL_HASH          MD5=dfcea335652dbf3518e1d02cab2cea97
+-  TIMEOUT           60
++  TIMEOUT           160
+   SOURCE_DIR        ${CMAKE_SOURCE_DIR}/3rdparty/mklml
+   CONFIGURE_COMMAND ""
+   BUILD_COMMAND     ""
+diff --git a/cmake/onednn.cmake b/cmake/onednn.cmake
+index 688b217..65c81e6 100644
+--- a/cmake/onednn.cmake
++++ b/cmake/onednn.cmake
+@@ -26,7 +26,7 @@ include(ExternalProject)
+
+ # cmake-format: off
+ ExternalProject_Add(onednn
+-  GIT_REPOSITORY    https://github.com/oneapi-src/oneDNN.git
++  GIT_REPOSITORY    https://gitee.com/qccz123456/oneDNN.git
+   GIT_TAG           v3.2
+   SOURCE_DIR        ${CMAKE_SOURCE_DIR}/3rdparty/onednn
+   BINARY_DIR        ${CMAKE_SOURCE_DIR}/3rdparty/onednn
+diff --git a/cmake/sentencepiece.cmake b/cmake/sentencepiece.cmake
+index 6db581d..e2ef220 100644
+--- a/cmake/sentencepiece.cmake
++++ b/cmake/sentencepiece.cmake
+@@ -26,7 +26,7 @@ include(ExternalProject)
+
+ # cmake-format: off
+ ExternalProject_Add(sentencepiece_lib
+-  URL               https://github.com/google/sentencepiece/releases/download/v0.1.99/sentencepiece-0.1.99.tar.gz
++  URL               https://gitee.com/qccz123456/sentencepiece/releases/download/v0.1.99/sentencepiece-0.1.99.tar.gz
+   URL_HASH          MD5=6af04027121d138eb12c458a53df937e
+   TIMEOUT           60
+   SOURCE_DIR        ./sentencepiece-prefix
 ```

@@ -14,6 +14,22 @@ The compile option for the same data type is conflict.
 
 # Step by Step Tutorial
 
+1) Need to buy an aliyun c8i instances, like:
+```
+付费类型: 按量付费  
+地域: 华北2(北京)
+可用区: 华北2可用区1  
+网络类型: 专有网络  
+专有网络: [默认]vpc-2zebggnduq9w11p1tinv1
+交换机: [默认]vsw-2zehknv6936um0619a8e4
+实例规格: 计算型c8i / ecs.c8i.12xlarge (48vCPU 96GiB)
+镜像: Ubuntu 22.04 64位(安全加固)  
+系统盘: ESSD云盘 40GiB  随实例释放 PLO(单盘IOPS性能上限1万)
+公网带宽: 按使用流量5Mbps  
+安全组: sg-2zeh6hcxz3fdh52h93ww  
+弹性网卡:eth0/[默认]vsw-2zehknv6936um0619a8e4
+```
+
 ```bash
 # Pull xFT docker image
 $ docker pull cesg-prc-registry.cn-beijing.cr.aliyuncs.com/xfastertransformer/xfastertransformer:dev-ubuntu22.04

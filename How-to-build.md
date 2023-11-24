@@ -47,3 +47,9 @@ python3 setup.py bdist_wheel --verbose
 # add tag
 python setup.py egg_info --tag-build="avx512+fp32" bdist_wheel --verbose
 ```
+
+## Convert models
+
+```bash
+python -c "import xfastertransformer as xft; xft.LlamaConvert().converter("/data/llama-2-7b-chat","/data/llama-2-7b-chat-xft", "fp16")"
+```

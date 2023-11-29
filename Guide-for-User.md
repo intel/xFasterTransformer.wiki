@@ -125,6 +125,19 @@ index 4baec46..de9e06c 100644
    SOURCE_DIR        ${CMAKE_SOURCE_DIR}/3rdparty/mklml
    CONFIGURE_COMMAND ""
    BUILD_COMMAND     ""
+diff --git a/cmake/oneccl.cmake b/cmake/oneccl.cmake
+index 40951cf..1ced91d 100644
+--- a/cmake/oneccl.cmake
++++ b/cmake/oneccl.cmake
+@@ -26,7 +26,7 @@ include(ExternalProject)
+ 
+ # cmake-format: off
+ ExternalProject_Add(oneccl
+-  GIT_REPOSITORY    https://github.com/oneapi-src/oneCCL.git
++  GIT_REPOSITORY    https://gitee.com/qccz123456/oneCCL.git
+   GIT_TAG           2021.10
+   SOURCE_DIR        ${CMAKE_SOURCE_DIR}/3rdparty/oneccl
+   BINARY_DIR        ${CMAKE_SOURCE_DIR}/3rdparty/oneccl
 diff --git a/cmake/onednn.cmake b/cmake/onednn.cmake
 index 688b217..65c81e6 100644
 --- a/cmake/onednn.cmake
@@ -152,16 +165,16 @@ index 6db581d..e2ef220 100644
    TIMEOUT           60
    SOURCE_DIR        ./sentencepiece-prefix
 diff --git a/cmake/xdnn.cmake b/cmake/xdnn.cmake
-index a8f2814..4564688 100644
+index 731a1c1..78c0f71 100644
 --- a/cmake/xdnn.cmake
 +++ b/cmake/xdnn.cmake
 @@ -26,7 +26,7 @@ include(ExternalProject)
  
  # cmake-format: off
  ExternalProject_Add(xdnn_lib
--  URL               https://github.com/intel/xFasterTransformer/releases/download/IntrinsicGemm/xdnn_v1.1.tar.gz
-+  URL               https://gitee.com/qccz123456/xFasterTransformer/releases/download/IntrinsicGemm/xdnn_v1.1.tar.gz
-   URL_HASH          MD5=b49bf8808d66ea75cfba80a406c9a587
+-  URL               https://github.com/intel/xFasterTransformer/releases/download/IntrinsicGemm/xdnn_v1.2.1.tar.gz
++  URL               https://gitee.com/qccz123456/xFasterTransformer/releases/download/IntrinsicGemm/xdnn_v1.2.1.tar.gz
+   URL_HASH          MD5=b55b5d58c92339aa088dcc6e1df6ede2
    TIMEOUT           60
    SOURCE_DIR        ${CMAKE_SOURCE_DIR}/3rdparty/xdnn
 ```

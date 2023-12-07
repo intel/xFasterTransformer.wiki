@@ -11,5 +11,4 @@ Welcome to the xFasterTransformer wiki!
 
 [Q&A](https://github.com/intel/xFasterTransformer/wiki/Q&A)
 
-![image](https://github.com/intel/xFasterTransformer/assets/33472713/8aec8a61-d64b-4338-afc3-049168b6604d)
-
+![lADPKGXzYNDxFBrNBQDNAvo_762_1280 jpg_720x720q90g](https://github.com/intel/xFasterTransformer/assets/33472713/d4249b67-6884-4a44-bce2-4e871188979f)

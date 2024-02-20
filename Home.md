@@ -11,4 +11,4 @@ Welcome to the xFasterTransformer wiki!
 
 [Q&A](https://github.com/intel/xFasterTransformer/wiki/Q&A)
 
-![微信图片_20240202110832](https://github.com/intel/xFasterTransformer/assets/83744562/69b39245-764c-49c5-a1f5-a7d22889f03c)
+![MicrosoftTeams-image (9)](https://github.com/intel/xFasterTransformer/assets/33472713/27e57184-e8c0-4024-a2b8-0bac0ff3dde6)

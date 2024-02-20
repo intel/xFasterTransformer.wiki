@@ -1,4 +1,4 @@
-##
+## Guide for Developer
 
 1) Enable pipeline parallel: https://github.com/intel/xFasterTransformer/pull/221
 2) Build w/ ICX: https://github.com/intel/xFasterTransformer/pull/228

@@ -1,4 +1,4 @@
-Welcome to the xFasterTransformer wiki!
+![67083a312dc35e289b7289e7d5951fb6](https://github.com/intel/xFasterTransformer/assets/33472713/e2959de2-dba6-4389-bb40-520adb96dc09)
 
 [User Guide](https://github.com/intel/xFasterTransformer/wiki/Guide-for-User)  
 [Developer Guide](https://github.com/intel/xFasterTransformer/wiki/Guide-for-Developer)
@@ -10,5 +10,3 @@ Welcome to the xFasterTransformer wiki!
 [Code Contribution](https://github.com/intel/xFasterTransformer/wiki/Code-Contribution)  
 
 [Q&A](https://github.com/intel/xFasterTransformer/wiki/Q&A)
-
-![xft_wx_4 3](https://github.com/intel/xFasterTransformer/assets/83744562/5c2c1554-4376-4f08-8e30-75abdccb1f9e)

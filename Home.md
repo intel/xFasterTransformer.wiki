@@ -1,6 +1,6 @@
 # 微信群：
-![微信图片_20250422153059](https://github.com/user-attachments/assets/66979a97-abb7-4ea6-8128-4a453dc16b7d)
 
+![微信图片_20250506145352](https://github.com/user-attachments/assets/32b629de-3a1d-4f21-903a-c2c5e8461c24)
 
 [Developer Guide](https://github.com/intel/xFasterTransformer/wiki/Guide-for-Developer)
 

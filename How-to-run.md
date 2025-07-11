@@ -20,3 +20,17 @@ FIRST_TOKEN_WEIGHT_LOCATION=1 NEXT_TOKEN_WEIGHT_LOCATION=3 OMP_NUM_THREADS=20 mp
 ```
 
 export $(python -c 'import xfastertransformer as xft; print(xft.get_env())')
+
+
+# ENV for xDNN
+XDNN_N64  for all gemv but will overwrite with vars below
+XDNN_N64_N  for normal gemv
+XDNN_N64_NR  for normal gemv with residential
+XDNN_N64_A  for batchA gemv
+N64Flag_AR  for batchA gemv with residential
+N64Flag_C  for batchC gemv
+N64Flag_CR  for batchC gemv with residential
+
+if vars > 0 then using N64 version kernel
+if vars < 0 then using N16 version kernel
+if var == 0 then using default dispatch method
